@@ -34,7 +34,7 @@
 </div>
 
 - 🐍 **Building Foundations:** Honing core logic through **Python** and **Bash** scripting to create functional, practical applications.
-- ✨ **Vibe Coding:** Embracing intent-driven development. I orchestrate and iterate with AI tools (my 24/7 digital mentors) to deconstruct complex logic and debug tricky errors.
+- ✨ **Agentic coding:** Practice intent-driven development by orchestrating and iterating with AI tools to break down complex logic and resolve tough bugs.
 - 📝 **Documentation:** Breaking down difficult concepts into simple, scannable guides. Check out my repositories for Markdown cheat sheets and help guides!
 - 🤝 **Community:** I value growth, respect, and constructive feedback. I'm always open to tips on how to improve my code.
 
