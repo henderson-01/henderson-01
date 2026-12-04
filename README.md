@@ -14,10 +14,10 @@
 
 ### 🛠️ Tech Stack & Tools
 
-**Languages & IDEs** <br>
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=fff) ![Bash](https://img.shields.io/badge/Bash-4EAA25?logo=gnubash&logoColor=fff) ![Vim](https://img.shields.io/badge/Vim-%2311AB00.svg?logo=vim&logoColor=white) ![PyCharm](https://img.shields.io/badge/PyCharm-000?logo=pycharm&logoColor=fff) ![Visual Studio Code](https://custom-icon-badges.demolab.com/badge/Visual%20Studio%20Code-0078d7.svg?logo=vsc&logoColor=white)
+**Languages, Databases & IDEs** <br>
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=fff) ![SQLite](https://img.shields.io/badge/SQLite-%2307405e.svg?logo=sqlite&logoColor=white) ![Bash](https://img.shields.io/badge/Bash-4EAA25?logo=gnubash&logoColor=fff) ![Vim](https://img.shields.io/badge/Vim-%2311AB00.svg?logo=vim&logoColor=white) ![PyCharm](https://img.shields.io/badge/PyCharm-000?logo=pycharm&logoColor=fff) ![Visual Studio Code](https://custom-icon-badges.demolab.com/badge/Visual%20Studio%20Code-0078d7.svg?logo=vsc&logoColor=white)
 
-**AI & Vibe Coding** <br>
+**AI & Agentic Coding** <br>
 ![Ollama](https://img.shields.io/badge/Ollama-fff?logo=ollama&logoColor=000) ![LM Studio](https://img.shields.io/badge/LM%20Studio-6F42C1?logo=lmstudio&logoColor=white) ![OpenCode](https://img.shields.io/badge/OpenCode-181818?logo=square&logoColor=white) ![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-000?logo=githubcopilot&logoColor=fff) ![CodeRabbit](https://img.shields.io/badge/CodeRabbit-FF5700?logo=coderabbit&logoColor=white)
 
 **Environment & DevOps** <br>
@@ -44,7 +44,8 @@
 
 <div align="center">
   
-### 🏆 Certifications
+### 🎓 Education & Certificates
+
 **Python Developer Certification** - [freeCodeCamp](https://www.freecodecamp.org/certification/henderson-01/python-v9) (Issued: September 2026)
 
 <hr style="border: none; height: 1px; background: #30363d; margin: 24px 0;">
