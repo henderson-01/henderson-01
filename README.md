@@ -46,6 +46,8 @@
   
 ### 🎓 Education & Certificates
 
+**Python Programming (CS50P)** - [Harvard University](https://cs50.harvard.edu/certificates/5a885009-7ebd-4a16-8473-117e8dbbddf1) (Issued: December 2026)
+
 **Python Developer Certification** - [freeCodeCamp](https://www.freecodecamp.org/certification/henderson-01/python-v9) (Issued: September 2026)
 
 <hr style="border: none; height: 1px; background: #30363d; margin: 24px 0;">
