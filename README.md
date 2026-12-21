@@ -1,12 +1,14 @@
 <div align="center">
-  <h1>🪐 Hello there! Welcome</h1>
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=22&pause=1000&color=3A7CA5&center=true&vCenter=true&width=435&lines=Junior+Developer;Python+Enthusiast;Always+Learning" alt="Typing SVG" />
-</div>
 
-<p align="center">
-  <i>On a continuous Python journey studying the fundamentals & building projects.</i><br>
+# 🪐 Hello there! Welcome
+
+*I'm on a continuous Python journey studying the fundamentals & building projects.*
+
+<a href="https://github.com/henderson-01?tab=repositories">
   <img src="https://img.shields.io/github/stars/henderson-01?style=flat-square&label=Total%20Stars&color=3A7CA5&labelColor=1E1E1E&logo=github&logoColor=white" alt="Total Stars" />
-</p>
+</a>
+
+</div>
 
 <hr style="border: none; height: 1px; background: #30363d; margin: 24px 0;">
 
