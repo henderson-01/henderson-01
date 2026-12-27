@@ -2,7 +2,8 @@
 
 # 🪐 Hello there! Welcome
 
-*I'm on a continuous Python journey studying the fundamentals & building projects.*
+*Hi, I'm Carl! I'm continuously developing my Python skills and strengthening my understanding of the fundamentals.*  
+*I put what I learn into practice by building hands-on projects and exploring new concepts along the way.*  
 
 <a href="https://github.com/henderson-01?tab=repositories">
   <img src="https://img.shields.io/github/stars/henderson-01?style=flat-square&label=Total%20Stars&color=3A7CA5&labelColor=1E1E1E&logo=github&logoColor=white" alt="Total Stars" />
