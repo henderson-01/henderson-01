@@ -2,7 +2,7 @@
 
 # 🪐 Hello there! Welcome
 
-*Hi, I'm Carl! I'm continuously developing my Python skills and strengthening my understanding of the fundamentals.*  
+*I'm Carl! I'm continuously developing my Python skills and strengthening my understanding of the fundamentals.*  
 *I put what I learn into practice by building hands-on projects and exploring new concepts along the way.*  
 
 <a href="https://github.com/henderson-01?tab=repositories">
